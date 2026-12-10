@@ -6,7 +6,6 @@
   <a href="https://steliosloukakos.com"><img src="./assets/website.svg" height="36" alt="Website" /></a>
   <a href="https://steliosloukakos.com/?page=projects"><img src="./assets/projects.svg" height="36" alt="Selected projects" /></a>
   <a href="https://www.linkedin.com/in/stelios-loukakos-9b52152b2"><img src="./assets/linkedin.svg" height="36" alt="LinkedIn" /></a>
-  <a href="mailto:stloukakos@yahoo.com"><img src="./assets/email.svg" height="36" alt="Email Stelios" /></a>
 </p>
 
 <br />
@@ -101,7 +100,7 @@ A closer look at my work.
 
 For a project, an AI engineering opportunity or a conversation about working together:
 
-**(mailto:stloukakos@yahoo.com)** · [Contact form](https://steliosloukakos.com/?page=contact) · [LinkedIn](https://www.linkedin.com/in/stelios-loukakos-9b52152b2)
+[Contact form](https://steliosloukakos.com/?page=contact) · [LinkedIn](https://www.linkedin.com/in/stelios-loukakos-9b52152b2)
 
 ---
 
