@@ -101,7 +101,7 @@ A closer look at my work.
 
 For a project, an AI engineering opportunity or a conversation about working together:
 
-**[stloukakos@yahoo.com](mailto:stloukakos@yahoo.com)** · [Contact form](https://steliosloukakos.com/?page=contact) · [LinkedIn](https://www.linkedin.com/in/stelios-loukakos-9b52152b2)
+**(mailto:stloukakos@yahoo.com)** · [Contact form](https://steliosloukakos.com/?page=contact) · [LinkedIn](https://www.linkedin.com/in/stelios-loukakos-9b52152b2)
 
 ---
 
